@@ -1,0 +1,45 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+# Build output
+dist/
+build/
+
+# Vite / Vue
+.vite/
+*.local
+
+# VSCode
+.vscode/
+
+# Mac / Linux system files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.*.local
+
+# Sensitive certificates / keys
+server/certificate/*.pem
+
+# Optional: history / temporary files
+*.tmp
+*.bak
+*.swp
+
+# IDE / editor files
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Optional: generated files
+*.cache/
